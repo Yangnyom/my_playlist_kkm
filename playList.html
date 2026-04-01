@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>최애 앨범 소개</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+        }
+        body {
+            padding: 30px;
+            background-color: #000000;
+        }
+        .container {
+            width: 100%;
+            background-color: #141414;
+            padding: 50px;
+            border: 1px solid #434343;
+        }
+        #albumHead {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 1px solid #2F4F4F;
+            padding-bottom: 30px;
+        }
+        .artist-name {
+            color: #FFB6C1; 
+            font-weight: bold;
+            letter-spacing: 5px;
+            font-size: 1.0rem;
+        }
+        h1 {
+            font-size: 3.0rem;
+            color: #ffffff;
+            margin: 15px 0;
+        }
+        .subtitle {
+            font-size: 1.1rem;
+            color: #777777;
+            font-style: italic;
+        }
+        section {
+            margin-bottom: 45px;
+        }
+        h2 {
+            font-size: 1.4rem;
+            color: #FFB6C1;
+            margin-bottom: 20px;
+            padding-left: 10px;
+            border-left: 4px solid #2F4F4F;
+        }
+        .lyricsBox {
+            background: #1c1c1c;
+            padding: 25px;
+            border: 1px solid #2F4F4F;
+            border-radius: 4px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .lyricsBox p {
+            margin: 8px 0;
+            font-size: 1.1rem;
+            color: #aaaaaa;
+            transition: 0.3s;
+        }
+        .lyricsBox p:hover {
+            color: #ffffff;
+            transform: scale(1.1);
+        }
+        #charmList {
+            list-style: none;
+            padding-left: 5px;
+        }
+        #charmList li {
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 30px;
+            color: #bbbbbb;
+        }
+        #charmList li::before {
+            content: "▶";
+            position: absolute;
+            left: 0;
+            font-size: 0.9rem;
+        }
+        #trackTable {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #161616;
+        }
+        #trackTable th {
+            background-color: #2F4F4F; 
+            color: #FFB6C1;
+            padding: 15px;
+            font-size: 0.85rem;
+            border: 1px solid #333333;
+        }
+        #trackTable td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #222222;
+            color: #aaaaaa;
+            font-size: 0.95rem;
+        }
+        #trackTable tbody tr:nth-child(even) {
+            background-color: #1c1c1c;
+        }
+        #trackTable tbody tr:hover {
+            background-color: #252525;
+            cursor: default;
+        }
+        #albumButton {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .listen-btn {
+            background-color: transparent;
+            color: #FFB6C1;
+            border: 1px solid #FFB6C1;
+            padding: 18px 0;
+            width: 100%;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1rem;
+            font-weight: bold;
+            letter-spacing: 3px;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+        .listen-btn:hover {
+            background-color: #FFB6C1;
+            color: #2F4F4F;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header id="albumHead">
+            <p class="artist-name">프론트엔드 프로그래밍 4조</p>
+            <h1>4조 플레이리스트</h1>
+            <p class="subtitle">조원 최애곡 모음 플레이리스트</p>
+        </header>
+
+        <section class="info-section">
+            <h2>✨내 곡의 입덕 포인트</h2>
+            <ul id="charmList">
+                <li>공감을 주는 한 편의 시와 같은 가사</li>
+                <li>가슴을 울리는 소울과 독특한 엇박 플로우</li>
+                <li>곡 분위기에 어울리는 피처링</li>
+            </ul>
+        </section>
+
+        <section class="lyrics-section">
+            <h2>🎵 내 곡의 킬링 파트 가사 (광대)</h2>
+            <div class="lyricsBox">
+                <p>내가 웃고 있나요</p>
+                <p>모두 거짓이겠죠</p>
+                <p>날 보는 이들의 눈빛 속에는</p>
+                <p>슬픔이 젖어있는데</p>
+            </div>
+        </section>
+
+        <section class="track-section">
+            <h2>🎧 추천 플레이리스트</h2>
+            <table id="trackTable">
+                <thead>
+                    <tr>
+                        <th>Track</th>
+                        <th>곡명</th>
+                        <th>아티스트</th> 
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>01</td>
+                        <td>부동의 첫사랑</td>
+                        <td>10cm</td>
+                        <td>4:27</td>
+                    </tr>
+                    <tr>
+                        <td>02</td>
+                        <td>하루</td>
+                        <td>포지션</td>
+                        <td>5:20</td>
+                    </tr>
+                    <tr>
+                        <td>03</td>
+                        <td>에피소드</td>
+                        <td>이무진</td>
+                        <td>3:26</td>
+                    </tr>
+                    <tr>
+                        <td>04</td>
+                        <td>광대</td>
+                        <td>리쌍</td>
+                        <td>3:47</td>
+                    </tr>
+                    <tr>
+                        <td>05</td>
+                        <td>here with me</td>
+                        <td>d4vd</td>
+                        <td>3:42</td>
+                    </tr>
+                    <tr>
+                        <td>06</td>
+                        <td>lovey dovey</td>
+                        <td>빅나티</td>
+                        <td>3:40</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <footer id="albumButton">
+            <button class="listen-btn">전곡 스밍하러 가기</button>
+        </footer>
+    </div>
+
+</body>
+</html>
